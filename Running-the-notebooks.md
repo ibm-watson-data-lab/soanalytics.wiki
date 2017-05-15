@@ -15,6 +15,7 @@
     # Enter your source database name
     database = '--mydatabasename--'
    ```
+* Run the notebook `Kernel` > `Restart & Run all`
 
 * Add the _user analysis_ notebook from URL 
   * https://raw.githubusercontent.com/ibm-cds-labs/soanalytics/master/notebooks/so-who-is-asking.ipynb
@@ -31,4 +32,4 @@
     # Enter your source database name
     database = '--mydatabasename--'
    ```
-
+* Run the notebook `Kernel` > `Restart & Run all`
